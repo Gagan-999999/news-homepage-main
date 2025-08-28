@@ -1,0 +1,353 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+:root {
+  /* ### Primary */
+  --Soft_orange: hsl(35, 77%, 62%);
+  --Soft_red: hsl(5, 85%, 63%);
+
+  /* ### Neutral */
+  --Off-white: hsl(36, 100%, 99%);
+  --Grayish-blue: hsl(233, 8%, 79%);
+  --Dark-grayish-blue: hsl(236, 13%, 42%);
+  --Very-dark-blue: hsl(240, 100%, 5%);
+
+  --main-gap: clamp(1.5rem, 5.33vw, 3rem);
+}
+
+.font-400 {
+  font-weight: 400;
+}
+.font-700 {
+  font-weight: 700;
+}
+.font-800 {
+  font-weight: 800;
+}
+/* colors for texts*/
+.white {
+  color: var(--Off-white);
+}
+.grayish-blue {
+  color: var(--Grayish-blue);
+}
+.dark-grayish-blue {
+  color: var(--Dark-grayish-blue);
+}
+.dark-blue {
+  color: var(--Very-dark-blue);
+}
+.red {
+  color: var(--Soft_red);
+}
+/* RESET */
+
+/* Box sizing rules */
+/* Prevent font size inflation */
+html {
+  font-size: 62.5%;
+  box-sizing: border-box;
+  text-size-adjust: none;
+  -moz-text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+}
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+/* Remove default margin in favour of better control in authored CSS */
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+blockquote,
+dl,
+dd {
+  margin-block-end: 0;
+}
+
+/* Remove list styles on ul, ol elements with a list role, which suggests default styling will be removed */
+ul[role="list"],
+ol[role="list"] {
+  list-style: none;
+}
+
+/* Set core body defaults */
+body {
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+/* Remove default margins */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+* {
+  margin: 0;
+}
+
+/* Set shorter line heights on headings and interactive elements */
+h1,
+h2,
+h3,
+h4,
+button,
+input,
+label {
+  line-height: 1.1;
+}
+
+/* Balance text wrapping on headings */
+h1,
+h2,
+h3,
+h4 {
+  overflow-wrap: break-word;
+}
+
+/* A elements that don't have a class get default styles */
+a:not([class]) {
+  text-decoration-skip-ink: auto;
+  color: currentColor;
+}
+
+/* Make images easier to work with */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Inherit fonts for inputs and buttons */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+/* Make sure textareas without a rows attribute are not tiny */
+textarea:not([rows]) {
+  min-height: 10em;
+}
+
+/* remove animations for people who've turned them off */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Smooth scroll */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+button {
+  cursor: pointer;
+}
+/* end */
+
+body {
+  font-size: clamp(1.3rem, 4vw, 1.5rem);
+  font-family: "Inter", sans-serif;
+  background-color: var(--Off-white);
+  padding-inline: clamp(1.2rem, 4vw, 20rem);
+  padding-block: clamp(2.5rem, 8vw, 6rem);
+  position: relative;
+  /* overflow-y: hidden; */
+}
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nav-bar,
+.container {
+  max-width: 115rem;
+  margin: auto;
+}
+.web-logo {
+  width: clamp(4rem, 13.33vw, 6.5rem);
+  cursor: pointer;
+}
+.container,
+.others {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--main-gap);
+}
+.container {
+  padding-block: clamp(2rem, 8vw, 5rem);
+}
+.heading {
+  font-size: 2.8em;
+}
+.description {
+  padding-block-end: var(--main-gap);
+}
+.read-button {
+  background-color: var(--Soft_red);
+  border: none;
+  letter-spacing: 0.3rem;
+  font-size: 0.95em;
+  padding: 1.2rem 3rem;
+}
+.read-button:hover {
+  background-color: var(--Very-dark-blue);
+  color: var(--Off-white);
+}
+.new-section {
+  background-color: var(--Very-dark-blue);
+  padding-inline: var(--main-gap);
+}
+.new-section > div {
+  padding-block: clamp(2.5vw, 8vw, 3rem);
+}
+.border-bottom {
+  border-bottom: 1px solid var(--Dark-grayish-blue);
+}
+.new-section h3 {
+  line-height: 1.7;
+  font-size: 1.35em;
+  cursor: pointer;
+}
+.new-section h3:hover {
+  color: var(--Soft_orange);
+}
+.new {
+  color: var(--Soft_orange);
+  font-size: 2em;
+  padding-block-start: var(--main-gap);
+}
+.sections {
+  display: flex;
+  gap: var(--main-gap);
+}
+.sections img {
+  width: clamp(8rem, 26.66vw, 10rem);
+  height: auto;
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.content h2 {
+  font-size: 2.1em;
+}
+.content h3 {
+  font-size: 1.3em;
+  cursor: pointer;
+}
+.content h3:hover {
+  color: var(--Soft_red);
+}
+
+/* Side nav list */
+.menu-list {
+  position: fixed;
+  width: 65%;
+  height: 100vh;
+  right: 0;
+  top: 0;
+  padding: 2.5rem 2rem;
+  background-color: var(--Off-white);
+  z-index: 999;
+}
+.close-icon-container {
+  display: flex;
+  justify-content: flex-end;
+  padding-block-end: 7rem;
+}
+.mobile-nav-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  font-size: 1.15em;
+}
+.mobile-nav-list a,
+.nav-list a {
+  text-decoration: none;
+  color: var(--Dark-grayish-blue);
+}
+.mobile-nav-list a:hover,
+.nav-list a:hover {
+  color: var(--Soft_red);
+}
+
+.hidden {
+  display: none;
+}
+/* nav icon */
+.menu-icon {
+  cursor: pointer;
+}
+
+/* overlay */
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-color: rgb(0, 0, 0, 0.5);
+}
+/* nav-bar */
+@media screen and (min-width: 47.5em) {
+  .container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .image-container {
+    grid-area: 1 / 1 / 2 / span 2;
+  }
+  .menu-icon {
+    display: none;
+  }
+  .nav-list {
+    display: flex;
+    gap: clamp(3rem, 10.66vw, 4rem);
+    list-style: none;
+    padding: 0;
+  }
+  .heading {
+    font-size: 3em;
+  }
+}
+@media screen and (min-width: 75em) {
+  .container,
+  .others {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .new-section {
+    grid-area: 1 / -1 / span 2 / -2;
+  }
+  .others {
+    grid-column: 1 / -1;
+  }
+  .heading {
+    font-size: 3.3em;
+    padding-inline-end: 3.5rem;
+  }
+}

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <title>Frontend Mentor | News homepage</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="nav-bar">
+        <img
+          src="assets/images/logo.svg"
+          alt="Website main logo"
+          class="web-logo"
+        />
+        <img
+          src="assets/images/icon-menu.svg"
+          alt="Icon menu logo"
+          class="menu-icon"
+        />
+        <ul class="nav-list hidden">
+          <li><a href="#" class="font-400">Home</a></li>
+          <li><a href="#" class="font-400">New</a></li>
+          <li><a href="#" class="font-400">Popular</a></li>
+          <li><a href="#" class="font-400">Trending</a></li>
+          <li><a href="#" class="font-400">Categories</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main class="main">
+      <article class="container">
+        <picture class="image-container">
+          <source
+            media="(min-width:40.625em)"
+            srcset="assets/images/image-web-3-desktop.jpg"
+          />
+          <img
+            src="assets/images/image-web-3-mobile.jpg"
+            alt="Web-3 image"
+            class="mobile-web-image"
+          />
+        </picture>
+        <h1 class="heading font-800 dark-blue">
+          The Bright Future of Web 3.0?
+        </h1>
+        <div class="context">
+          <p class="font-400 description dark-grayish-blue">
+            We dive into the next evolution of the web that claims to put the
+            power of the platforms back into the hands of the people. But is it
+            really fulfilling its promise?
+          </p>
+          <button type="button" class="read-button font-800 dark-blue">
+            READ MORE
+          </button>
+        </div>
+        <div class="new-section">
+          <h2 class="font-700 new">New</h2>
+          <div class="border-bottom">
+            <h3 class="font-700 white">Hydrogen VS Electric Cars</h3>
+            <p class="font-400 grayish-blue">
+              Will hydrogen-fueled cars ever catch up to EVs?
+            </p>
+          </div>
+          <div class="border-bottom">
+            <h3 class="font-700 white">The Downsides of AI Artistry</h3>
+            <p class="font-400 grayish-blue">
+              What are the possible adverse effects of on-demand AI image
+              generation?
+            </p>
+          </div>
+          <div>
+            <h3 class="font-700 white">Is VC Funding Drying Up?</h3>
+            <p class="font-400 grayish-blue">
+              Private funding by VC firms is down 50% YOY. We take a look at
+              what that means.
+            </p>
+          </div>
+        </div>
+        <div class="others">
+          <div class="sections">
+            <img
+              src="assets/images/image-retro-pcs.jpg"
+              alt="Reviving Retro PCs image"
+            />
+            <div class="content">
+              <h2 class="font-700 red">01</h2>
+              <h3 class="font-800 dark-blue">Reviving Retro PCs</h3>
+              <p class="font-400 dark-grayish-blue">
+                What happens when old PCs are given modern upgrades?
+              </p>
+            </div>
+          </div>
+          <div class="sections">
+            <img
+              src="assets/images/image-top-laptops.jpg"
+              alt="Top laptops of 2022 image"
+            />
+            <div class="content">
+              <h2 class="font-700 red">02</h2>
+              <h3 class="font-800 dark-blue">Top 10 Laptops of 2022</h3>
+              <p class="font-400 dark-grayish-blue">
+                Our best picks for various needs and budgets.
+              </p>
+            </div>
+          </div>
+          <div class="sections">
+            <img
+              src="assets/images/image-gaming-growth.jpg"
+              alt="Gaming growth image"
+            />
+            <div class="content">
+              <h2 class="font-700 red">03</h2>
+              <h3 class="font-800 dark-blue">The Growth of Gaming</h3>
+              <p class="font-400 dark-grayish-blue">
+                How the pandemic has sparked fresh opportunities.
+              </p>
+            </div>
+          </div>
+        </div>
+      </article>
+    </main>
+    <div class="menu-list hidden">
+      <div class="close-icon-container">
+        <img
+          src="assets/images/icon-menu-close.svg"
+          alt="icon-menu-close"
+          class="close-menu-icon"
+        />
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="#" class="font-400">Home</a></li>
+        <li><a href="#" class="font-400">New</a></li>
+        <li><a href="#" class="font-400">Popular</a></li>
+        <li><a href="#" class="font-400">Trending</a></li>
+        <li><a href="#" class="font-400">Categories</a></li>
+      </ul>
+    </div>
+    <div class="overlay hidden"></div>
+    <script src="main.js"></script>
+  </body>
+</html>
